@@ -44,8 +44,9 @@ pip install -r requirements.txt
 python scripts/reproduce_all.py        # all figures + tables from data/
 ```
 
-Every figure and statistical test reads from the committed summary CSVs in `data/`; no
-engine checkout is needed to reproduce them. The `scripts/extract_*.py` scripts
+The figures and tables that `reproduce_all.py` builds read from the committed summary CSVs
+in `data/`; no engine checkout is needed for them. The §4.3 citation rate (70.6%) cannot be
+reproduced from this repo, because it needs the reasoning text. The `scripts/extract_*.py` scripts
 (re)generate those CSVs from a local `warringstates-engine` checkout (set
 `WARRINGSTATES_ENGINE` if it is not a sibling directory).
 
