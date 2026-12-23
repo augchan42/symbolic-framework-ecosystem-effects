@@ -17,6 +17,7 @@ python scripts/table_pressure_invariance.py # pressure invariance
 python scripts/table_content_independence.py # hexagram/tarot × action chi-squared
 python scripts/table_decision_isolation.py # §4.3 memory-free decision isolation (ADR-WSE-019)
 python scripts/table_breach_depth.py       # §4.5 breach depth-not-condition (ADR-WSE-018)
+python scripts/table_factorial_interaction.py # §4.8 factorial stalemate interaction test
 python scripts/figure_gradient.py          # reasoning-length boxplot
 python scripts/figure_winners.py           # winner distribution bars
 python scripts/figure_peak_scs.py          # peak SC boxplot
@@ -26,6 +27,7 @@ python scripts/power_analysis.py           # Supplementary power analysis
 python scripts/extract_han_orders.py       # → han_orders.csv + oracle_casts.csv
 python scripts/extract_decision_probes.py  # → decision_probes_summary.csv (960 probes)
 python scripts/extract_breach_depth.py     # → breach_depth.csv (per-game Chu breach)
+python scripts/extract_reasoning_lengths.py # → reasoning_lengths.csv
 ```
 
 ## Architecture
@@ -89,7 +91,7 @@ scripts/        # One script per figure/table, plus reproduce_all.py
 
 ## Data Source
 
-Raw game data lives in the warringstates-engine repo. This repo contains extracted/summarized data sufficient to reproduce every figure and statistical test in the paper. Full game archives (diplomacy transcripts, agent prompts) are deliberately excluded — they may be used for future creative works.
+Raw game data lives in the warringstates-engine repo. This repo contains extracted/summarized data for the figures and tables that `scripts/reproduce_all.py` builds. It is not enough to reproduce the §4.3 citation rate (70.6%), which needs the reasoning text. Before changing the manuscript, read [ADR-SFEE-004](docs/adr/004-v3-correction-slate.md), the list of corrections for arXiv v3. Full game archives (diplomacy transcripts, agent prompts) are deliberately excluded — they may be used for future creative works.
 
 ## Dual-Timescale Intervention
 
